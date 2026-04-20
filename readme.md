@@ -3,10 +3,16 @@
 A simple and responsive registration form with real-time validation.  
 Built with **Vanilla JavaScript** to provide instant user feedback and improve form usability.
 
+[Live Demo](https://jimmy-ai2.github.io/form-validator/)
+
 ## About
 
 This project focuses on validating user input directly in the browser.  
 It uses dynamic styling and validation logic to guide users and prevent incorrect form submissions.
+
+### Snapshot
+
+<img width="1323" height="825" alt="Form validator snap" src="https://github.com/user-attachments/assets/7f0e40ec-0321-4484-ae3f-b83ac21d44ff" />
 
 ## Features
 
