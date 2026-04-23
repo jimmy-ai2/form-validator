@@ -29,13 +29,14 @@ This project ensures user inputs are validated in real-time, providing immediate
 
 ## Tech Stack
 
-- **HTML5** – Form structure and input fields  
-- **CSS3** – Styling, layout, and visual feedback  
-- **JavaScript (ES6+)** – Validation logic and DOM manipulation  
+- **HTML5** – Form structure and input fields
+- **CSS3** – Styling, layout, and visual feedback
+- **JavaScript (ES6+)** – Validation logic and DOM manipulation
 
 ---
 
 ## Live Demo
+
 [Check out the Live Demo](https://jimmy-ai2.github.io/form-validator/)
 
 ---
@@ -45,28 +46,28 @@ This project ensures user inputs are validated in real-time, providing immediate
 1. **Fill the Form**  
    Enter details into the input fields.
 
-2. **Validation Feedback**  
-   - Errors will appear if input is invalid  
-   - Success indicators show when input is correct  
+2. **Validation Feedback**
+   - Errors will appear if input is invalid
+   - Success indicators show when input is correct
 
 3. **Submit Form**  
    Form submission only works when all fields are valid.
 
 ---
 
-
 ## Screenshots
+
 <img width="1323" height="825" alt="Form validator snap" src="https://github.com/user-attachments/assets/7f0e40ec-0321-4484-ae3f-b83ac21d44ff" />
 
 ---
 
 ## Future Improvements
 
--  Show/Hide password toggle  
--  Dark mode support  
--  Improved mobile responsiveness  
--  More advanced validation rules  
--  Integration with backend validation  
+- Show/Hide password toggle
+- Dark mode support
+- Improved mobile responsiveness
+- More advanced validation rules
+- Integration with backend validation
 
 ---
 
@@ -78,15 +79,16 @@ This project was built to practice **form validation using Vanilla JavaScript**,
 
 ## Acknowledgements
 
-- Inspired by modern web forms and UI practices  
+- Inspired by modern web forms and UI practices
 
 ---
 
 ## Author
 
-**Jimmy Chege**  
+**Jimmy Gichui**
+
 - GitHub: https://github.com/jimmy-ai2
 
 ---
 
-⭐ *If you found this useful, feel free to star the repo!*
+⭐ _If you found this useful, feel free to star the repo!_
